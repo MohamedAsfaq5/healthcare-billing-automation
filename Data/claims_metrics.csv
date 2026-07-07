@@ -1,0 +1,8 @@
+```csv
+Metric,Before,After,Improvement
+Claims Processing Accuracy (%),86,98,↑12%
+Average Processing Time (days),8.2,3.7,↓55%
+Days Sales Outstanding (days),52,33,↓19 days
+Manual Data Entry Time (% of process),100,25,↓75%
+Claims Rework Rate (%),14,3.5,↓75%
+Annual Billing Cost ($M),4.8,2.7,↓44%
